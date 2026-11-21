@@ -7,10 +7,17 @@ export type CompanyAdminAuth =
   | { error: null; status: 200; user: User; adminCompanyIds: string[] };
 
 /**
- * Verify the caller is a tenant admin — i.e. `user_profiles.role = 'admin'`.
- * The returned `adminCompanyIds` is the set of company ids the caller belongs
- * to via `company_members`; the API must enforce that the target employee is
- * a member of one of these before any mutation.
+ * Verify the caller is a tenant admin.
+ *
+ * ORA-3356: admin rights are derived from the caller's **per-company**
+ * `company_members.role` (owner/admin), NOT from the global
+ * `user_profiles.role`. The old global-role check let an admin of company A
+ * act on a user merely because they shared some *other* company B, even where
+ * the caller was only a plain member of B.
+ *
+ * `adminCompanyIds` therefore contains only the companies where the caller is
+ * owner/admin. Every route gates its mutation on the target being a member of
+ * one of these, so the set is the caller's full admin reach.
  */
 export async function requireCompanyAdmin(): Promise<CompanyAdminAuth> {
   const supabase = await createServerClient();
@@ -20,22 +27,18 @@ export async function requireCompanyAdmin(): Promise<CompanyAdminAuth> {
   }
 
   const service = createServiceClient();
-  const { data: profile } = await service
-    .from("user_profiles")
-    .select("role")
-    .eq("auth_user_id", user.id)
-    .maybeSingle();
-
-  if (profile?.role !== "admin") {
-    return { error: "Kein Admin-Zugriff", status: 403, user: null, adminCompanyIds: [] };
-  }
-
   const { data: memberships } = await service
     .from("company_members")
-    .select("company_id")
+    .select("company_id, role")
     .eq("user_id", user.id);
 
-  const adminCompanyIds = (memberships ?? []).map((m) => m.company_id as string);
+  const adminCompanyIds = (memberships ?? [])
+    .filter((m) => m.role === "owner" || m.role === "admin")
+    .map((m) => m.company_id as string);
+
+  if (adminCompanyIds.length === 0) {
+    return { error: "Kein Admin-Zugriff", status: 403, user: null, adminCompanyIds: [] };
+  }
 
   return { error: null, status: 200, user, adminCompanyIds };
 }
