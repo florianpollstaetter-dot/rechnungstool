@@ -98,4 +98,4 @@ Nein, Zinsen und Betreibungskosten sind Schadenersatz und unterliegen nicht der 
 
 ---
 
-Orange Octo ist eine österreichische GmbH, der Gründer ist Jurist ({{GRUENDER_NAME}}). Die Seite ersetzt keine Rechtsberatung. Rechtsstand: §§ 456, 458 UGB und §§ 1000, 1333 ABGB, abgerufen am 24. Oktober 2026 auf ris.bka.gv.at; Basiszinssatz laut OeNB, abgerufen am selben Tag.
+Orange Octo ist eine österreichische GmbH, der Gründer ist Jurist ({{GRUENDER_NAME}}). Die Seite ersetzt keine Rechtsberatung. Rechtsstand: §§ 456, 458 UGB und §§ 1000, 1333 ABGB, abgerufen am 24. Oktober 2026 auf ris.bka.gv.at; Basiszinssatz laut OeNB, abgerufen am 1. Jänner 2027.
