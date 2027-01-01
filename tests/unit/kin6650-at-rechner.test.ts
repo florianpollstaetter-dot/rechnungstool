@@ -135,8 +135,23 @@ check("Verzug 3: Unternehmer über den Halbjahreswechsel 2025 → 15 Tage 11,73 
   assert.equal(r.pauschale, 0);
 });
 
-check("Verzug: 2027 → vorläufiger Basiszinssatz 2,03 % (seit 16.09.2026)", () => {
+check("Verzug: 1. Halbjahr 2027 → fester Basiszinssatz 2,03 % (OeNB am 1.1.2027), 11,23 %, nicht vorläufig", () => {
   const r = berechneVerzugszinsen({ betrag: 1_000, faelligAm: "2026-12-31", bezahltAm: "2027-01-10", art: "unternehmer" });
+  assert.equal(r.abschnitte[0].zinssatz, 11.23);
+  assert.equal(r.abschnitte[0].vorlaeufig, false);
+});
+
+check("Verzug 4: Unternehmer über den Jahreswechsel 2026/27 → 15 Tage 10,73 % + 15 Tage 11,23 %", () => {
+  const r = berechneVerzugszinsen({ betrag: 2_000, faelligAm: "2026-12-16", bezahltAm: "2027-01-15", art: "unternehmer" });
+  assert.deepEqual(
+    r.abschnitte.map((a) => [a.von, a.bis, a.tage, a.zinssatz, a.vorlaeufig]),
+    [["2026-12-17", "2026-12-31", 15, 10.73, false], ["2027-01-01", "2027-01-15", 15, 11.23, false]],
+  );
+  assert.equal(r.zinsen, 18.05); // 8,8192 + 9,2301
+});
+
+check("Verzug: 2. Halbjahr 2027 → noch vorläufig mit 2,03 %", () => {
+  const r = berechneVerzugszinsen({ betrag: 1_000, faelligAm: "2027-07-01", bezahltAm: "2027-07-11", art: "unternehmer" });
   assert.equal(r.abschnitte[0].zinssatz, 11.23);
   assert.equal(r.abschnitte[0].vorlaeufig, true);
 });

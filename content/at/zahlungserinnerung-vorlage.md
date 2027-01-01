@@ -2,9 +2,9 @@
 title: "Zahlungserinnerung und Mahnung: Vorlage für Österreich"
 h1: "Zahlungserinnerung und Mahnung: Vorlagen"
 slug: "zahlungserinnerung-vorlage"
-metaDescription: "Zahlungserinnerung und Mahnung Vorlage für Österreich: Aufbau, Fristen, Verzugszinsen und 40 € Pauschale. Als Word und PDF. Stand 24.10.2026."
+metaDescription: "Zahlungserinnerung und Mahnung Vorlage für Österreich: Aufbau, Fristen, Verzugszinsen und 40 € Pauschale. Als Word und PDF. Stand 01.01.2027."
 publishedAt: "2026-11-12"
-updatedAt: "2026-10-24"
+updatedAt: "2027-01-01"
 category: "Rechnung"
 rubrik: "Vorlagen und Rechner"
 targetKeyword: "zahlungserinnerung vorlage"
@@ -13,11 +13,11 @@ liveBedingung: "Seite braucht die Dateien {{DOWNLOAD_ZAHLUNGSERINNERUNG_*}} (Wor
 quellen:
   - "§§ 456, 458 UGB, RIS (Fassung vom 24.10.2026): https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001702&Paragraf=456"
   - "§§ 1000, 1333, 1334, 1486 ABGB, RIS (Fassung vom 24.10.2026): https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=1333"
-  - "OeNB, Basis- und Referenzzinssätze (abgerufen 24.10.2026): https://www.oenb.at/isawebstat/stabfrage/createReport?lang=DE&report=2.1"
+  - "OeNB, Basis- und Referenzzinssätze (abgerufen 24.10.2026 und 01.01.2027): https://www.oenb.at/isawebstat/stabfrage/createReport?lang=DE&report=2.1"
 ---
 # Zahlungserinnerung und Mahnung: Vorlagen
 
-Stand: 24. Oktober 2026 · Inhaltlich geprüft, Quellen am Ende der Seite
+Stand: 1. Jänner 2027 · Inhaltlich geprüft, Quellen am Ende der Seite
 
 ## Kurzantwort
 
@@ -59,9 +59,9 @@ Zusätzlich zu den Angaben oben:
 - eine klare, kurze Frist, am besten mit Datum
 - den Hinweis, was nach Fristablauf folgt
 
-Zu den Zinsen: Unter Unternehmern betragen sie 9,2 Prozentpunkte über dem Basiszinssatz, im zweiten Halbjahr 2026 also 10,73 Prozent pro Jahr (§ 456 UGB; OeNB, abgerufen 24.10.2026). Gegenüber Verbrauchern sind es 4 Prozent (§ 1000 ABGB). Wie du die Summe ausrechnest, zeigt die Seite [Verzugszinsen und Mahnspesen berechnen](/at/verzugszinsen-rechner).
+Zu den Zinsen: Unter Unternehmern betragen sie 9,2 Prozentpunkte über dem Basiszinssatz, im ersten Halbjahr 2027 also 11,23 Prozent pro Jahr, nämlich 2,03 Prozent Basiszinssatz plus 9,2 Prozentpunkte; im zweiten Halbjahr 2026 waren es 10,73 Prozent (§ 456 UGB; OeNB, abgerufen 01.01.2027). Gegenüber Verbrauchern sind es 4 Prozent (§ 1000 ABGB). Wie du die Summe ausrechnest, zeigt die Seite [Verzugszinsen und Mahnspesen berechnen](/at/verzugszinsen-rechner).
 
-Ein Beispiel: Die Rechnung über 1.380 Euro ist seit dem 28. Oktober überfällig. Am 18. November, nach 21 Tagen, mahnst du. Die Zinsen betragen 1.380 × 10,73 ÷ 100 × 21 ÷ 365 = 8,52 Euro. Dazu kommen 40 Euro Pauschale. Du forderst also 1.428,52 Euro bis zum 25. November.
+Ein Beispiel mit dem Satz des zweiten Halbjahres 2026: Die Rechnung über 1.380 Euro ist seit dem 28. Oktober 2026 überfällig. Am 18. November, nach 21 Tagen, mahnst du. Die Zinsen betragen 1.380 × 10,73 ÷ 100 × 21 ÷ 365 = 8,52 Euro. Dazu kommen 40 Euro Pauschale. Du forderst also 1.428,52 Euro bis zum 25. November.
 
 Gegenüber Verbrauchern verzichtest du auf die Pauschale, wenn du keine vereinbarte oder tatsächlich angefallene, angemessene Gebühr nachweisen kannst (§ 1333 Abs. 2 ABGB).
 
