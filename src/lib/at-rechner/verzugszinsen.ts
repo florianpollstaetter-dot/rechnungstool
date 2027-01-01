@@ -14,6 +14,7 @@
 //
 // Basiszinssatz: OeNB, „Basis- und Referenzzinssätze der Oesterreichischen
 // Nationalbank“, Tabelle 2.1, letzte Änderung 05.10.2026, abgerufen 24.10.2026
+// und erneut 01.01.2027 (KIN-6657: keine Änderung nach dem 16.09.26, am 1.1.2027 gilt 2,03)
 // (https://www.oenb.at/isawebstat/stabfrage/createReport?lang=DE&report=2.1).
 // Änderungen seit 2022: 27.07.22 −0,12 · 14.09.22 0,63 · 02.11.22 1,38 ·
 // 21.12.22 1,88 · 08.02.23 2,38 · 22.03.23 2,88 · 21.06.23 3,38 · 20.09.23 3,88 ·
@@ -27,7 +28,7 @@
 
 import { aufCent } from "./runden";
 
-export const VERZUGSZINSEN_STAND = "24.10.2026";
+export const VERZUGSZINSEN_STAND = "01.01.2027";
 export const UGB_AUFSCHLAG = 9.2; // Prozentpunkte, § 456 UGB
 export const ABGB_ZINSSATZ = 4; // Prozent p. a., § 1000 Abs. 1 ABGB
 export const MAHNPAUSCHALE_UGB = 40; // Euro, § 458 UGB
@@ -44,9 +45,10 @@ export const BASISZINSSATZ_HALBJAHR: Readonly<Record<string, number>> = {
   "2025-2": 1.53,
   "2026-1": 1.53,
   "2026-2": 1.53,
+  "2027-1": 2.03,
 };
 
-/** Seit 16.09.2026 geltender Basiszinssatz — wird für spätere Halbjahre als Annahme genommen. */
+/** Seit 16.09.2026 geltender Basiszinssatz — wird für spätere Halbjahre (ab 2. Halbjahr 2027) als Annahme genommen. */
 export const AKTUELLER_BASISZINSSATZ = 2.03;
 export const ERSTES_HALBJAHR = "2022-1";
 
